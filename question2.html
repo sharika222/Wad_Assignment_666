@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multiplication Table</title>
+  <script>
+    function generateTable() {
+      let n = document.getElementById("num").value;
+      n = parseInt(n);
+
+      if (isNaN(n)) {
+        alert("Please enter a valid number");
+        return;
+      }
+
+      let result = "Multiplication Table for " + n + ":<br><br>";
+      for (let i = 0; i <= 10; i++) {
+        result += n + " × " + i + " = " + (n * i) + "<br>";
+      }
+
+      document.getElementById("output").innerHTML = result;
+    }
+  </script>
+</head>
+<body>
+
+  <h2>Multiplication Table</h2>
+  <input type="text" id="num">
+  <button onclick="generateTable()">Generate Table</button>
+
+  <p id="output"></p>
+
+</body>
+</html>
